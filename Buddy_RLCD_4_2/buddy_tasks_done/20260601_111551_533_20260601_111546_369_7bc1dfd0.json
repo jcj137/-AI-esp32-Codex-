@@ -1,0 +1,5 @@
+﻿{
+    "command":  "echo post queued",
+    "note":  "post submit test",
+    "return_to_idle_seconds":  1
+}

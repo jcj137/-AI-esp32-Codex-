@@ -1,0 +1,5 @@
+﻿{
+    "command":  "echo curl queued",
+    "note":  "curl submit test",
+    "return_to_idle_seconds":  1
+}

@@ -1,0 +1,42 @@
+$script:BuddyRoot = $PSScriptRoot
+
+$script:BuddyMqttHost = "127.0.0.1"
+$script:BuddyMqttPort = 1884
+$script:BuddyMqttTopicState = "buddy/state"
+$script:BuddyHttpPrefix = "http://127.0.0.1:8765/"
+
+$script:BuddyMosquittoExe = "C:\Program Files\mosquitto\mosquitto.exe"
+$script:BuddyMosquittoPubExe = "C:\Program Files\mosquitto\mosquitto_pub.exe"
+$script:BuddyMosquittoSubExe = "C:\Program Files\mosquitto\mosquitto_sub.exe"
+
+$script:BuddyStateFile = Join-Path $BuddyRoot "buddy_state.txt"
+$script:BuddyEventsLog = Join-Path $BuddyRoot "buddy_events.log"
+$script:BuddySessionCurrentFile = Join-Path $BuddyRoot "buddy_current_session.json"
+$script:BuddySessionHistoryFile = Join-Path $BuddyRoot "buddy_session_history.csv"
+$script:BuddyMosquittoConf = Join-Path $BuddyRoot "mosquitto_buddy.conf"
+$script:BuddyInboxDir = Join-Path $BuddyRoot "buddy_inbox"
+$script:BuddyInboxDoneDir = Join-Path $BuddyRoot "buddy_inbox_done"
+$script:BuddyInboxFailedDir = Join-Path $BuddyRoot "buddy_inbox_failed"
+$script:BuddyTaskDir = Join-Path $BuddyRoot "buddy_tasks"
+$script:BuddyTaskDoneDir = Join-Path $BuddyRoot "buddy_tasks_done"
+$script:BuddyTaskFailedDir = Join-Path $BuddyRoot "buddy_tasks_failed"
+$script:BuddyDraftDir = Join-Path $BuddyRoot "buddy_task_drafts"
+$script:BuddyDraftDoneDir = Join-Path $BuddyRoot "buddy_task_drafts_done"
+$script:BuddyDraftFailedDir = Join-Path $BuddyRoot "buddy_task_drafts_failed"
+$script:BuddyWorkflowStateFile = Join-Path $BuddyRoot "buddy_workflow_state.json"
+$script:BuddyWorkflowAdapterStateFile = Join-Path $BuddyRoot "buddy_workflow_adapter_state.json"
+$script:BuddyWorkflowAdapterPollMs = 1000
+$script:BuddyWorkflowEventsFile = Join-Path $BuddyRoot "buddy_workflow_events.ndjson"
+$script:BuddyWorkflowEventsAdapterStateFile = Join-Path $BuddyRoot "buddy_workflow_events_adapter_state.json"
+$script:BuddyWorkflowEventsPollMs = 1000
+$script:BuddyTextMarkersFile = Join-Path $BuddyRoot "buddy_agent_log.txt"
+$script:BuddyTextMarkersAdapterStateFile = Join-Path $BuddyRoot "buddy_text_markers_adapter_state.json"
+$script:BuddyTextMarkersPollMs = 1000
+$script:BuddyDesktopAiLastResultFile = Join-Path $BuddyRoot "desktop_ai_last_result.json"
+$script:BuddyStateGuardPollSeconds = 1
+$script:BuddyHappyReturnToIdleSeconds = 8
+$script:BuddyErrorReturnToIdleSeconds = 15
+$script:BuddySadReturnToIdleSeconds = 12
+$script:BuddySessionGuardTimeoutSeconds = 1800
+$script:BuddySessionGuardPollSeconds = 30
+$script:BuddySessionTouchSeconds = 60

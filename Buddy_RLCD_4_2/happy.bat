@@ -1,0 +1,3 @@
+@echo off
+cd /d "%~dp0"
+powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0set_buddy_state.ps1" happy

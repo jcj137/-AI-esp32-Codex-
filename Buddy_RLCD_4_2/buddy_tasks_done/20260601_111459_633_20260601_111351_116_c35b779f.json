@@ -1,0 +1,5 @@
+﻿{
+    "command":  "echo cli queued",
+    "note":  "cli submit test",
+    "return_to_idle_seconds":  3
+}

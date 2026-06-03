@@ -1,0 +1,10 @@
+{
+  "provider": "simulated",
+  "ok": true,
+  "started_at": "2026-06-02T12:30:03",
+  "ended_at": "2026-06-02T12:30:06",
+  "elapsed_seconds": 2.59,
+  "timeout_seconds": 120,
+  "prompt": "last result validation",
+  "output": "Simulated provider received the prompt.\nPrompt: last result validation\nReplace this provider with Claude, Codex, OpenAI, or a local model later.\nKeep API keys on the computer side only."
+}

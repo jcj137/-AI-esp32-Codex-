@@ -1,0 +1,97 @@
+﻿
+[buddy:start] text marker chain test
+[buddy:speaking] text marker speaking test
+[buddy:success] text marker success test
+[buddy:idle] text marker adapter no-change check
+[buddy:thinking] ensure smoke thinking
+[buddy:speaking] ensure smoke speaking
+[buddy:success] ensure smoke success
+[buddy:start] Python demo started
+[buddy:touch] Python demo step 1/3
+[buddy:touch] Python demo step 2/3
+[buddy:touch] Python demo step 3/3
+[buddy:speaking] Python demo is preparing output
+[buddy:success] Python demo finished
+[buddy:start] Python demo started
+[buddy:touch] Python demo step 1/3
+[buddy:touch] Python demo step 2/3
+[buddy:touch] Python demo step 3/3
+[buddy:speaking] Python demo is preparing output
+[buddy:success] Python demo finished
+[buddy:thinking] regression thinking
+[buddy:speaking] regression speaking
+[buddy:success] regression success
+[buddy:start] AI task started: local AI success path
+[buddy:touch] Reading the request
+[buddy:touch] Planning the answer
+[buddy:touch] Checking the final shape
+[buddy:speaking] AI is streaming output
+[buddy:speaking] I received your task.
+[buddy:speaking] The desktop buddy is now driven by text markers.
+[buddy:speaking] A real Claude/Codex/OpenAI bridge can replace this demo body later.
+[buddy:speaking] The ESP32 still only receives safe MQTT state updates.
+[buddy:success] AI task completed
+[buddy:start] AI task started: local AI failure path
+[buddy:touch] Reading the request
+[buddy:touch] Planning the answer
+[buddy:touch] Checking the final shape
+[buddy:error] AI task failed: Simulated AI workflow failure
+[buddy:start] AI task started: local AI success validation
+[buddy:touch] Reading the request
+[buddy:touch] Planning the answer
+[buddy:touch] Checking the final shape
+[buddy:speaking] AI is streaming output
+[buddy:speaking] I received your task.
+[buddy:speaking] The desktop buddy is now driven by text markers.
+[buddy:speaking] A real Claude/Codex/OpenAI bridge can replace this demo body later.
+[buddy:speaking] The ESP32 still only receives safe MQTT state updates.
+[buddy:success] AI task completed
+[buddy:start] AI task started: local AI failure validation
+[buddy:touch] Reading the request
+[buddy:touch] Planning the answer
+[buddy:touch] Checking the final shape
+[buddy:error] AI task failed: Simulated AI workflow failure
+[buddy:start] AI task started: local AI optimized success
+[buddy:touch] Reading the request
+[buddy:touch] Planning the answer
+[buddy:touch] Checking the final shape
+[buddy:speaking] AI is streaming output
+[buddy:touch] I received your task.
+[buddy:touch] The desktop buddy is now driven by text markers.
+[buddy:touch] A real Claude/Codex/OpenAI bridge can replace this demo body later.
+[buddy:touch] The ESP32 still only receives safe MQTT state updates.
+[buddy:success] AI task completed
+[buddy:start] AI task started: local AI final validation
+[buddy:touch] Reading the request
+[buddy:touch] Planning the answer
+[buddy:touch] Checking the final shape
+[buddy:speaking] AI is streaming output
+[buddy:success] AI task completed
+[buddy:start] simulated task started
+[buddy:touch] preparing provider request
+[buddy:speaking] simulated output started
+[buddy:success] simulated task completed
+[buddy:start] command task started
+[buddy:touch] preparing provider request
+[buddy:speaking] command output started
+[buddy:success] command task completed
+[buddy:start] command task started
+[buddy:touch] preparing provider request
+[buddy:speaking] command output started
+[buddy:success] command task completed
+[buddy:start] claude task started
+[buddy:touch] preparing provider request
+[buddy:speaking] claude output started
+[buddy:error] claude task failed: Cannot find 'echo' in PATH. Install it first or use --provider-run with the full command.
+[buddy:start] claude task started
+[buddy:touch] preparing provider request
+[buddy:speaking] claude output started
+[buddy:success] claude task completed
+[buddy:start] command task started
+[buddy:touch] preparing provider request
+[buddy:speaking] command output started
+[buddy:error] command task failed: Command provider timed out after 2s
+[buddy:start] simulated task started
+[buddy:touch] preparing provider request
+[buddy:speaking] simulated output started
+[buddy:success] simulated task completed

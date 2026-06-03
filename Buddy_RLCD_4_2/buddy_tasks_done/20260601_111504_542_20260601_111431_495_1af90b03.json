@@ -1,0 +1,5 @@
+﻿{
+    "command":  "echo http queued",
+    "note":  "http submit test",
+    "return_to_idle_seconds":  1
+}

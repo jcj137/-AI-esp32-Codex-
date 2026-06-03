@@ -1,0 +1,99 @@
+﻿{"phase":"thinking","note":"flowlog start test 5","updated_at":"2026-06-01T20:09:04","source":"manual-event-log","task_id":"8195f755-cb74-49cf-8f60-9314e5a55753"}
+{"phase":"touch","note":"flowlog heartbeat test 5","updated_at":"2026-06-01T20:09:04","source":"manual-event-log","task_id":"8195f755-cb74-49cf-8f60-9314e5a55753"}
+{"phase":"speaking","note":"flowlog speaking test 5","updated_at":"2026-06-01T20:09:04","source":"manual-event-log","task_id":"8195f755-cb74-49cf-8f60-9314e5a55753"}
+{"phase":"success","note":"flowlog success test 5","updated_at":"2026-06-01T20:09:04","source":"manual-event-log","task_id":"8195f755-cb74-49cf-8f60-9314e5a55753"}
+{"phase":"thinking","note":"text marker chain test","updated_at":"2026-06-01T20:31:34","source":"text-marker","task_id":"55047ba6-0347-46e3-a8af-fe520acef904"}
+{"phase":"speaking","note":"text marker speaking test","updated_at":"2026-06-01T20:31:38","source":"text-marker","task_id":"55047ba6-0347-46e3-a8af-fe520acef904"}
+{"phase":"success","note":"text marker success test","updated_at":"2026-06-01T20:31:40","source":"text-marker","task_id":"55047ba6-0347-46e3-a8af-fe520acef904"}
+{"phase":"idle","note":"text marker adapter no-change check","updated_at":"2026-06-01T20:32:15","source":"text-marker"}
+{"phase":"thinking","note":"ensure smoke thinking","updated_at":"2026-06-01T20:38:57","source":"text-marker","task_id":"45760da7-2b2e-436f-977e-5dacf3b0b5c1"}
+{"phase":"speaking","note":"ensure smoke speaking","updated_at":"2026-06-01T20:39:02","source":"text-marker","task_id":"45760da7-2b2e-436f-977e-5dacf3b0b5c1"}
+{"phase":"success","note":"ensure smoke success","updated_at":"2026-06-01T20:39:07","source":"text-marker","task_id":"45760da7-2b2e-436f-977e-5dacf3b0b5c1"}
+{"phase":"thinking","note":"Python demo started","updated_at":"2026-06-01T20:53:06","source":"text-marker","task_id":"d0ecbfe0-1718-4b2b-8df2-71966d2a444c"}
+{"phase":"touch","note":"Python demo step 1/3","updated_at":"2026-06-01T20:53:08","source":"text-marker","task_id":"d0ecbfe0-1718-4b2b-8df2-71966d2a444c"}
+{"phase":"touch","note":"Python demo step 2/3","updated_at":"2026-06-01T20:53:09","source":"text-marker","task_id":"d0ecbfe0-1718-4b2b-8df2-71966d2a444c"}
+{"phase":"touch","note":"Python demo step 3/3","updated_at":"2026-06-01T20:53:09","source":"text-marker","task_id":"d0ecbfe0-1718-4b2b-8df2-71966d2a444c"}
+{"phase":"speaking","note":"Python demo is preparing output","updated_at":"2026-06-01T20:53:10","source":"text-marker","task_id":"d0ecbfe0-1718-4b2b-8df2-71966d2a444c"}
+{"phase":"success","note":"Python demo finished","updated_at":"2026-06-01T20:53:12","source":"text-marker","task_id":"d0ecbfe0-1718-4b2b-8df2-71966d2a444c"}
+{"phase":"thinking","note":"Python demo started","updated_at":"2026-06-01T20:54:31","source":"text-marker","task_id":"7f3de5f1-f913-4040-996b-3a9ee594631e"}
+{"phase":"touch","note":"Python demo step 1/3","updated_at":"2026-06-01T20:54:32","source":"text-marker","task_id":"7f3de5f1-f913-4040-996b-3a9ee594631e"}
+{"phase":"touch","note":"Python demo step 2/3","updated_at":"2026-06-01T20:54:34","source":"text-marker","task_id":"7f3de5f1-f913-4040-996b-3a9ee594631e"}
+{"phase":"touch","note":"Python demo step 3/3","updated_at":"2026-06-01T20:54:35","source":"text-marker","task_id":"7f3de5f1-f913-4040-996b-3a9ee594631e"}
+{"phase":"speaking","note":"Python demo is preparing output","updated_at":"2026-06-01T20:54:35","source":"text-marker","task_id":"7f3de5f1-f913-4040-996b-3a9ee594631e"}
+{"phase":"success","note":"Python demo finished","updated_at":"2026-06-01T20:54:37","source":"text-marker","task_id":"7f3de5f1-f913-4040-996b-3a9ee594631e"}
+{"phase":"thinking","note":"regression thinking","updated_at":"2026-06-02T08:23:26","source":"text-marker","task_id":"3341ae56-464e-4304-b493-db2fd95ae9d5"}
+{"phase":"speaking","note":"regression speaking","updated_at":"2026-06-02T08:23:36","source":"text-marker","task_id":"3341ae56-464e-4304-b493-db2fd95ae9d5"}
+{"phase":"success","note":"regression success","updated_at":"2026-06-02T08:23:48","source":"text-marker","task_id":"3341ae56-464e-4304-b493-db2fd95ae9d5"}
+{"phase":"thinking","note":"AI task started: local AI success path","updated_at":"2026-06-02T08:34:46","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"touch","note":"Reading the request","updated_at":"2026-06-02T08:34:47","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"touch","note":"Planning the answer","updated_at":"2026-06-02T08:34:49","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"touch","note":"Checking the final shape","updated_at":"2026-06-02T08:34:49","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"speaking","note":"AI is streaming output","updated_at":"2026-06-02T08:34:51","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"speaking","note":"I received your task.","updated_at":"2026-06-02T08:34:51","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"speaking","note":"The desktop buddy is now driven by text markers.","updated_at":"2026-06-02T08:34:52","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"speaking","note":"A real Claude/Codex/OpenAI bridge can replace this demo body later.","updated_at":"2026-06-02T08:34:52","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"speaking","note":"The ESP32 still only receives safe MQTT state updates.","updated_at":"2026-06-02T08:34:53","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"success","note":"AI task completed","updated_at":"2026-06-02T08:34:54","source":"text-marker","task_id":"70e72ef0-c0ff-4c58-b191-282459b4e93b"}
+{"phase":"thinking","note":"AI task started: local AI failure path","updated_at":"2026-06-02T08:35:09","source":"text-marker","task_id":"5c8fbd49-3cf7-4112-94ae-467a642072d9"}
+{"phase":"touch","note":"Reading the request","updated_at":"2026-06-02T08:35:10","source":"text-marker","task_id":"5c8fbd49-3cf7-4112-94ae-467a642072d9"}
+{"phase":"touch","note":"Planning the answer","updated_at":"2026-06-02T08:35:12","source":"text-marker","task_id":"5c8fbd49-3cf7-4112-94ae-467a642072d9"}
+{"phase":"touch","note":"Checking the final shape","updated_at":"2026-06-02T08:35:12","source":"text-marker","task_id":"5c8fbd49-3cf7-4112-94ae-467a642072d9"}
+{"phase":"error","note":"AI task failed: Simulated AI workflow failure","updated_at":"2026-06-02T08:35:14","source":"text-marker","task_id":"5c8fbd49-3cf7-4112-94ae-467a642072d9"}
+{"phase":"thinking","note":"AI task started: local AI success validation","updated_at":"2026-06-02T08:37:40","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"touch","note":"Reading the request","updated_at":"2026-06-02T08:37:41","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"touch","note":"Planning the answer","updated_at":"2026-06-02T08:37:42","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"touch","note":"Checking the final shape","updated_at":"2026-06-02T08:37:43","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"speaking","note":"AI is streaming output","updated_at":"2026-06-02T08:37:44","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"speaking","note":"I received your task.","updated_at":"2026-06-02T08:37:45","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"speaking","note":"The desktop buddy is now driven by text markers.","updated_at":"2026-06-02T08:37:45","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"speaking","note":"A real Claude/Codex/OpenAI bridge can replace this demo body later.","updated_at":"2026-06-02T08:37:46","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"speaking","note":"The ESP32 still only receives safe MQTT state updates.","updated_at":"2026-06-02T08:37:47","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"success","note":"AI task completed","updated_at":"2026-06-02T08:37:48","source":"text-marker","task_id":"d0827ef5-bdad-429c-bc36-30016b758d95"}
+{"phase":"thinking","note":"AI task started: local AI failure validation","updated_at":"2026-06-02T08:38:03","source":"text-marker","task_id":"dea973b7-92d9-43c5-ba2f-d0c07f482ea7"}
+{"phase":"touch","note":"Reading the request","updated_at":"2026-06-02T08:38:04","source":"text-marker","task_id":"dea973b7-92d9-43c5-ba2f-d0c07f482ea7"}
+{"phase":"touch","note":"Planning the answer","updated_at":"2026-06-02T08:38:04","source":"text-marker","task_id":"dea973b7-92d9-43c5-ba2f-d0c07f482ea7"}
+{"phase":"touch","note":"Checking the final shape","updated_at":"2026-06-02T08:38:06","source":"text-marker","task_id":"dea973b7-92d9-43c5-ba2f-d0c07f482ea7"}
+{"phase":"error","note":"AI task failed: Simulated AI workflow failure","updated_at":"2026-06-02T08:38:06","source":"text-marker","task_id":"dea973b7-92d9-43c5-ba2f-d0c07f482ea7"}
+{"phase":"thinking","note":"AI task started: local AI optimized success","updated_at":"2026-06-02T08:39:14","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"touch","note":"Reading the request","updated_at":"2026-06-02T08:39:15","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"touch","note":"Planning the answer","updated_at":"2026-06-02T08:39:16","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"touch","note":"Checking the final shape","updated_at":"2026-06-02T08:39:17","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"speaking","note":"AI is streaming output","updated_at":"2026-06-02T08:39:18","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"touch","note":"I received your task.","updated_at":"2026-06-02T08:39:19","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"touch","note":"The desktop buddy is now driven by text markers.","updated_at":"2026-06-02T08:39:19","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"touch","note":"A real Claude/Codex/OpenAI bridge can replace this demo body later.","updated_at":"2026-06-02T08:39:20","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"touch","note":"The ESP32 still only receives safe MQTT state updates.","updated_at":"2026-06-02T08:39:21","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"success","note":"AI task completed","updated_at":"2026-06-02T08:39:23","source":"text-marker","task_id":"dd75bb00-22af-445c-84aa-2fa2794c4dcd"}
+{"phase":"thinking","note":"AI task started: local AI final validation","updated_at":"2026-06-02T08:40:05","source":"text-marker","task_id":"ad89cb19-be71-484a-a480-6ded13de8108"}
+{"phase":"touch","note":"Reading the request","updated_at":"2026-06-02T08:40:05","source":"text-marker","task_id":"ad89cb19-be71-484a-a480-6ded13de8108"}
+{"phase":"touch","note":"Planning the answer","updated_at":"2026-06-02T08:40:06","source":"text-marker","task_id":"ad89cb19-be71-484a-a480-6ded13de8108"}
+{"phase":"touch","note":"Checking the final shape","updated_at":"2026-06-02T08:40:08","source":"text-marker","task_id":"ad89cb19-be71-484a-a480-6ded13de8108"}
+{"phase":"speaking","note":"AI is streaming output","updated_at":"2026-06-02T08:40:08","source":"text-marker","task_id":"ad89cb19-be71-484a-a480-6ded13de8108"}
+{"phase":"success","note":"AI task completed","updated_at":"2026-06-02T08:40:12","source":"text-marker","task_id":"ad89cb19-be71-484a-a480-6ded13de8108"}
+{"phase":"thinking","note":"simulated task started","updated_at":"2026-06-02T10:08:57","source":"text-marker","task_id":"f319fff7-a117-427a-a82a-43197202d7a5"}
+{"phase":"touch","note":"preparing provider request","updated_at":"2026-06-02T10:08:57","source":"text-marker","task_id":"f319fff7-a117-427a-a82a-43197202d7a5"}
+{"phase":"success","note":"simulated task completed","updated_at":"2026-06-02T10:09:01","source":"text-marker","task_id":"f319fff7-a117-427a-a82a-43197202d7a5"}
+{"phase":"thinking","note":"command task started","updated_at":"2026-06-02T10:09:35","source":"text-marker","task_id":"89c5cad6-59fe-4b0d-be11-7b98e8811275"}
+{"phase":"touch","note":"preparing provider request","updated_at":"2026-06-02T10:09:35","source":"text-marker","task_id":"89c5cad6-59fe-4b0d-be11-7b98e8811275"}
+{"phase":"speaking","note":"command output started","updated_at":"2026-06-02T10:09:36","source":"text-marker","task_id":"89c5cad6-59fe-4b0d-be11-7b98e8811275"}
+{"phase":"success","note":"command task completed","updated_at":"2026-06-02T10:09:36","source":"text-marker","task_id":"89c5cad6-59fe-4b0d-be11-7b98e8811275"}
+{"phase":"thinking","note":"command task started","updated_at":"2026-06-02T10:12:09","source":"text-marker","task_id":"c4f75a94-8059-46c9-8848-007cd10e69f1"}
+{"phase":"touch","note":"preparing provider request","updated_at":"2026-06-02T10:12:10","source":"text-marker","task_id":"c4f75a94-8059-46c9-8848-007cd10e69f1"}
+{"phase":"speaking","note":"command output started","updated_at":"2026-06-02T10:12:10","source":"text-marker","task_id":"c4f75a94-8059-46c9-8848-007cd10e69f1"}
+{"phase":"success","note":"command task completed","updated_at":"2026-06-02T10:12:11","source":"text-marker","task_id":"c4f75a94-8059-46c9-8848-007cd10e69f1"}
+{"phase":"thinking","note":"claude task started","updated_at":"2026-06-02T10:53:46","source":"text-marker","task_id":"52ec0dcc-3657-4d1c-a7af-4ba5fc604976"}
+{"phase":"touch","note":"preparing provider request","updated_at":"2026-06-02T10:53:46","source":"text-marker","task_id":"52ec0dcc-3657-4d1c-a7af-4ba5fc604976"}
+{"phase":"speaking","note":"claude output started","updated_at":"2026-06-02T10:53:48","source":"text-marker","task_id":"52ec0dcc-3657-4d1c-a7af-4ba5fc604976"}
+{"phase":"error","note":"claude task failed: Cannot find \u0027echo\u0027 in PATH. Install it first or use --provider-run with the full command.","updated_at":"2026-06-02T10:53:49","source":"text-marker","task_id":"52ec0dcc-3657-4d1c-a7af-4ba5fc604976"}
+{"phase":"thinking","note":"claude task started","updated_at":"2026-06-02T10:54:29","source":"text-marker","task_id":"b6080c23-1543-4de9-b95b-ba7543ab1fb3"}
+{"phase":"touch","note":"preparing provider request","updated_at":"2026-06-02T10:54:29","source":"text-marker","task_id":"b6080c23-1543-4de9-b95b-ba7543ab1fb3"}
+{"phase":"speaking","note":"claude output started","updated_at":"2026-06-02T10:54:30","source":"text-marker","task_id":"b6080c23-1543-4de9-b95b-ba7543ab1fb3"}
+{"phase":"success","note":"claude task completed","updated_at":"2026-06-02T10:54:30","source":"text-marker","task_id":"b6080c23-1543-4de9-b95b-ba7543ab1fb3"}
+{"phase":"thinking","note":"command task started","updated_at":"2026-06-02T11:11:38","source":"text-marker","task_id":"115fd24c-e47b-47df-a02f-5debdacbf54a"}
+{"phase":"touch","note":"preparing provider request","updated_at":"2026-06-02T11:11:38","source":"text-marker","task_id":"115fd24c-e47b-47df-a02f-5debdacbf54a"}
+{"phase":"speaking","note":"command output started","updated_at":"2026-06-02T11:11:40","source":"text-marker","task_id":"115fd24c-e47b-47df-a02f-5debdacbf54a"}
+{"phase":"error","note":"command task failed: Command provider timed out after 2s","updated_at":"2026-06-02T11:11:42","source":"text-marker","task_id":"115fd24c-e47b-47df-a02f-5debdacbf54a"}
+{"phase":"thinking","note":"simulated task started","updated_at":"2026-06-02T12:30:04","source":"text-marker","task_id":"6c4f086b-7b59-48f8-85e0-82deab0dc018"}
+{"phase":"touch","note":"preparing provider request","updated_at":"2026-06-02T12:30:05","source":"text-marker","task_id":"6c4f086b-7b59-48f8-85e0-82deab0dc018"}
+{"phase":"speaking","note":"simulated output started","updated_at":"2026-06-02T12:30:05","source":"text-marker","task_id":"6c4f086b-7b59-48f8-85e0-82deab0dc018"}
+{"phase":"success","note":"simulated task completed","updated_at":"2026-06-02T12:30:07","source":"text-marker","task_id":"6c4f086b-7b59-48f8-85e0-82deab0dc018"}

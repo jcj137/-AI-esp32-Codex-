@@ -1,0 +1,5 @@
+﻿{
+    "command":  "echo draft command ok",
+    "note":  "draft command test",
+    "return_to_idle_seconds":  1
+}
